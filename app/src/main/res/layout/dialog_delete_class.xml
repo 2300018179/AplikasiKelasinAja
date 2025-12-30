@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="@drawable/bg_dialog">
+
+    <!-- JUDUL -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Hapus Kelas"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="20dp"/>
+
+    <!-- BOX PESAN -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Anda Yakin Ingin\nMenghapus Kelas Ini?"
+        android:textAlignment="center"
+        android:textSize="16sp"
+        android:textColor="#000000"
+        style="@style/CategoryItem"
+        android:padding="16dp"
+        android:layout_marginBottom="20dp"/>
+
+    <!-- BUTTON -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btnIya"
+            android:layout_width="120dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="12dp"
+            android:backgroundTint="#7684C0"
+            android:text="IYA"
+            android:textAllCaps="true"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btnTidak"
+            android:layout_width="120dp"
+            android:layout_height="40dp"
+            android:text="TIDAK"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:textAllCaps="true"
+            android:backgroundTint="#7684C0"
+            android:textSize="18sp"/>
+    </LinearLayout>
+
+</LinearLayout>

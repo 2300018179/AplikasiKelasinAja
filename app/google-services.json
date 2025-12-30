@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "155442371526",
+    "firebase_url": "https://kelasinaja-debcb-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "kelasinaja-debcb",
+    "storage_bucket": "kelasinaja-debcb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:155442371526:android:d3fbb78923a64b990530c7",
+        "android_client_info": {
+          "package_name": "com.pmob.KelasinAja"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBaq6lfGH7-FL_PfC4Dnll4e-0PKCeLH1I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:155442371526:android:7f1e18554edcc0b50530c7",
+        "android_client_info": {
+          "package_name": "com.pmob.kelasinaja"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBaq6lfGH7-FL_PfC4Dnll4e-0PKCeLH1I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:155442371526:android:03b9b90d9e80b23d0530c7",
+        "android_client_info": {
+          "package_name": "com.pmob.myapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBaq6lfGH7-FL_PfC4Dnll4e-0PKCeLH1I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

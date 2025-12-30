@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFFFFF">
+
+    <!-- HEADER -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:padding="16dp"
+        android:background="#B29ABBEA">
+
+        <ImageView
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:src="@drawable/logo" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Kelasin Aja"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#7684C0"
+            android:layout_marginStart="12dp" />
+    </LinearLayout>
+
+    <!-- CONTENT -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal"
+            android:padding="24dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Booking Class"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="#000000"
+                android:layout_marginBottom="30dp" />
+
+            <!-- DROPDOWN MATA PELAJARAN -->
+            <Spinner
+                android:id="@+id/spinnerMapel"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:background="@drawable/bg_input"
+                android:paddingHorizontal="16dp"
+                android:layout_marginBottom="16dp" />
+
+            <!-- DROPDOWN JADWAL -->
+            <Spinner
+                android:id="@+id/spinnerJadwal"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:background="@drawable/bg_input"
+                android:paddingHorizontal="16dp"
+                android:layout_marginBottom="16dp" />
+
+            <!-- NAMA (READ ONLY) -->
+            <EditText
+                android:id="@+id/edtNama"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:hint="Nama"
+                android:background="@drawable/bg_input"
+                android:paddingHorizontal="16dp"
+                android:layout_marginBottom="16dp"
+                android:enabled="false"
+                android:focusable="false"
+                android:inputType="none" />
+
+            <!-- EMAIL (READ ONLY) -->
+            <EditText
+                android:id="@+id/edtEmail"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:hint="Email"
+                android:background="@drawable/bg_input"
+                android:paddingHorizontal="16dp"
+                android:layout_marginBottom="40dp"
+                android:enabled="false"
+                android:focusable="false"
+                android:inputType="none" />
+
+            <!-- BUTTON CONFIRM -->
+            <Button
+                android:id="@+id/btnBook"
+                android:layout_width="220dp"
+                android:layout_height="55dp"
+                android:text="CONFIRM"
+                android:textStyle="bold"
+                android:textAllCaps="true"
+                android:backgroundTint="#7684C0"
+                android:textColor="#FFFFFF"
+                android:layout_marginTop="30dp"
+                android:textSize="18sp" />
+
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- BOTTOM NAV -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:weightSum="4"
+        android:background="#C7DBF7">
+
+        <ImageView
+            android:id="@+id/iconHome"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:layout_margin="20dp"
+            android:src="@drawable/home" />
+
+        <ImageView
+            android:id="@+id/iconBooking"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:layout_margin="20dp"
+            android:src="@drawable/bg_booking" />
+
+        <ImageView
+            android:id="@+id/iconReport"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:layout_margin="20dp"
+            android:src="@drawable/report" />
+
+        <ImageView
+            android:id="@+id/iconProfile"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:layout_margin="20dp"
+            android:src="@drawable/profile" />
+    </LinearLayout>
+
+</LinearLayout>

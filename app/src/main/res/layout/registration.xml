@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:gravity="center_horizontal">
+
+        <!-- Tombol kembali -->
+        <ImageView
+            android:id="@+id/btnBack"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:src="@drawable/back"
+            android:layout_gravity="start"
+            android:contentDescription="Back" />
+
+        <!-- Header -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Registration"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#7684C0"
+            android:layout_marginTop="10dp"/>
+
+        <!-- Gambar profile -->
+        <ImageView
+            android:layout_width="150dp"
+            android:layout_height="150dp"
+            android:src="@drawable/bg_profile"
+            android:layout_marginTop="20dp"
+            android:contentDescription="Profile" />
+
+        <!-- Input nama -->
+        <EditText
+            android:id="@+id/inputNama"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Nama"
+            android:background="@drawable/bg_input"
+            android:padding="16dp"
+            android:layout_marginTop="30dp"
+            android:textColor="#000000"
+            android:textColorHint="#8C8C8C"/>
+
+        <!-- Input email -->
+        <EditText
+            android:id="@+id/inputEmail"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Email"
+            android:padding="16dp"
+            android:background="@drawable/bg_input"
+            android:layout_marginTop="20dp"
+            android:textColor="#000000"
+            android:textColorHint="#8C8C8C"
+            android:inputType="textEmailAddress"/>
+
+        <!-- Input password -->
+        <EditText
+            android:id="@+id/inputPassword"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Password"
+            android:padding="16dp"
+            android:background="@drawable/bg_input"
+            android:layout_marginTop="20dp"
+            android:inputType="textPassword"
+            android:textColor="#000000"
+            android:textColorHint="#8C8C8C"/>
+
+        <!-- Tombol registrasi -->
+        <Button
+            android:id="@+id/btnRegister"
+            android:layout_width="220dp"
+            android:layout_height="55dp"
+            android:text="CONFIRM"
+            android:textStyle="bold"
+            android:textAllCaps="true"
+            android:backgroundTint="#7684C0"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="30dp"
+            android:textSize="18sp"/>
+
+    </LinearLayout>
+</ScrollView>

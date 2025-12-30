@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="@drawable/bg_dialog">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Class Room"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="20dp"/>
+
+    <LinearLayout style="@style/InfoBox">
+        <TextView
+            style="@style/InfoLeft"
+            android:text="Sesi"/>
+        <TextView
+            android:id="@+id/txtSesi"
+            style="@style/InfoRight"/>
+    </LinearLayout>
+
+    <LinearLayout style="@style/InfoBox">
+        <TextView style="@style/InfoLeft" android:text="Slot"/>
+        <TextView
+            android:id="@+id/txtSlot"
+            style="@style/InfoRight"/>
+    </LinearLayout>
+
+    <LinearLayout style="@style/InfoBox">
+        <TextView style="@style/InfoLeft" android:text="Durasi"/>
+        <TextView
+            android:id="@+id/txtDurasi"
+            style="@style/InfoRight"/>
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btnMeet"
+        style="@style/DialogButton"
+        android:text="Meet"
+        android:layout_marginTop="24dp"/>
+
+    <Button
+        android:id="@+id/btnMateri"
+        style="@style/DialogButton"
+        android:text="Materi"/>
+
+    <Button
+        android:id="@+id/btnClose"
+        style="@style/DialogButton"
+        android:text="Tutup"/>
+</LinearLayout>

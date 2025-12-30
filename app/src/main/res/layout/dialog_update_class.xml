@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="@drawable/bg_dialog">
+
+    <!-- TITLE -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Edit Kelas"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="20dp"/>
+
+    <!-- SPINNER JADWAL -->
+    <Spinner
+        android:id="@+id/spinnerEditJadwal"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:background="@drawable/bg_input"
+        android:paddingHorizontal="16dp"
+        android:spinnerMode="dropdown"
+        android:layout_marginBottom="32dp"/>
+
+    <!-- BUTTON CONFIRM -->
+    <Button
+        android:id="@+id/btnConfirmEdit"
+        style="@style/DialogButton"
+        android:text="Confrim"/>
+
+</LinearLayout>
